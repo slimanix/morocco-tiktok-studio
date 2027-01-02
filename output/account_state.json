@@ -308,6 +308,10 @@
     "2027-01-01": {
       "videos_posted": 0,
       "warmed_up": false
+    },
+    "2027-01-02": {
+      "videos_posted": 0,
+      "warmed_up": false
     }
   }
 }
